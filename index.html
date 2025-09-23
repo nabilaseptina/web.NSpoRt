@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>N-SpoRt</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,300;0,400;0,700;1,700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Feather Icons-->
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <!-- My Style -->
+    <link rel="stylesheet" href="css/style.css"
+  </head>
+
+  <body>
+    <!-- Navbar Start-->
+    <nav class="navbar">
+      <a href="#" class="navbar-logo">
+        <span class="black">N-S</span><span class="red">po</span
+        ><span class="black">R</span><span class="red">t</span>.
+      </a>
+      <div class="navbar-nav">
+        <a href="#">Beranda</a> <a href="#about">Tentang Kami</a>
+        <a href="#menu">Produk</a> <a href="#products">Item</a>
+        <a href="#contact">Kontak</a>
+      </div>
+      <div class="navbar-extra">
+        <a href="#" id="search-button"><i data-feather="search"></i></a>
+        <a href="#" id="shopping-cart-button"><i data-feather="shopping-cart"></i></a>
+        <a href="#" id="hamburger-menu"><i data-feather="menu"></i></a>
+      </div>
+      <!-- Seacrh Form Start -->
+      <div class="search-form">
+        <input type="search" id="search-box" placeholder="cari barang..." />
+        <label for="search-box"><i data-feather="search"></i></label>
+      </div>
+      <!-- Seacrh Form End -->
+      <!-- Shopping Cart Start -->
+       <div class="shopping-cart">
+        <div class="cart-item">
+          <img src="img/products/1.png" alt="Product 1">
+          <div class="item-detail">
+            <h3>HypeRun 1</h3>
+            <div class="item-price">Rp 1.500.000</div>
+          </div>
+          <i data-feather="trash-2" class="remove-item"></i>
+        </div>
+        <div class="cart-item">
+          <img src="img/products/2.png" alt="Product 1">
+          <div class="item-detail">
+            <h3>SwiftTime</h3>
+            <div class="item-price">Rp 5.500.000</div>
+          </div>
+          <i data-feather="trash-2" class="remove-item"></i>
+        </div>
+        <div class="cart-item">
+          <img src="img/products/3.png" alt="Product 1">
+          <div class="item-detail">
+            <h3>HypeRun 2</h3>
+            <div class="item-price">Rp 1.000.000</div>
+          </div>
+          <i data-feather="trash-2" class="remove-item"></i>
+        </div>
+       </div>
+      <!-- Shopping Cart End -->
+    </nav>
+    <!-- Navbar End-->
+
+    <!-- Hero Section Start -->
+    <section class="hero" id="home">
+      <main class="content">
+        <h1 class="navbar-logo">
+          <span class="white">S</span>
+          <span class="black">P</span>
+          <span class="white">O</span>
+          <span class="black">R</span>
+          <span class="white">T</span>
+          <span class="black">Y</span>
+        </h1>
+        <p class="tagline">Cepat, Trendy, Aktif</p>
+        <a href="#" class="cta">Beli Sekarang</a>
+      </main>
+    </section>
+    <!-- Hero Section End -->
+
+    <!-- About Section Start -->
+    <section id="about" class="about">
+      <h2><span>Tentang</span> <span class="kami">Kami</span></h2>
+      <div class="row">
+        <div class="about-img">
+          <img src="img/lari.jpg" alt="Tentang Kami" />
+        </div>
+        <div class="content">
+          <h3 class="highlight">Kenapa Harus Pilih N-SpoRt?</h3>
+          <p>
+            Di N-SpoRt, olahraga jadi lebih seru dan stylish. Kami hadir dengan
+            perlengkapan kece, nyaman, dan berkualitas, bikin kamu makin pede,
+            makin semangat, serta tetap on point setiap langkahnya.
+          </p>
+          <p>
+            N-SpoRt bukan sekadar toko, tapi partner olahraga kamu. Semua
+            kebutuhan tersedia, dari sepatu, outfit, sampai aksesoris. Jadi,
+            olahraga nggak ngebosenin, vibes tetap fun, aktif, dan pastinya
+            lebih keren.
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- About Section End -->
+
+    <!-- Menu Section Start-->
+    <section id="menu" class="menu">
+      <h2><span class="barang">Produk</span><span class="kami"> Kami</span></h2>
+      <p>
+        Olahraga itu bukan cuma keringetan, tapi cara paling cool buat jaga
+        mood, body goals, mental tetap on point, dan mungkin bisa jadi ajang
+        pamer outfit juga.
+      </p>
+      <div class="row">
+        <div class="menu-card">
+          <img src="img/menu/sepatu.jpg" alt="Sepatu" class="menu-card-img" />
+          <h3 class="menu-card-title">- Sepatu -</h3>
+          <p class="menu-card-price">Rp 1.000.000</p>
+        </div>
+        <div class="menu-card">
+          <img src="img/menu/baju.jpg" alt="Baju" class="menu-card-img" />
+          <h3 class="menu-card-title">- Baju -</h3>
+          <p class="menu-card-price">Rp 500.000</p>
+        </div>
+        <div class="menu-card">
+          <img src="img/menu/celana.jpg" alt="Celana" class="menu-card-img" />
+          <h3 class="menu-card-title">- Celana -</h3>
+          <p class="menu-card-price">Rp 250.000</p>
+        </div>
+        <div class="menu-card">
+          <img src="img/menu/jam.jpg" alt="Jam" class="menu-card-img" />
+          <h3 class="menu-card-title">- Jam Tangan -</h3>
+          <p class="menu-card-price">Rp 5.000.000</p>
+        </div>
+        <div class="menu-card">
+          <img src="img/menu/tas.jpg" alt="Tas" class="menu-card-img" />
+          <h3 class="menu-card-title">- Tas -</h3>
+          <p class="menu-card-price">Rp 300.000</p>
+        </div>
+      </div>
+    </section>
+    <!-- Menu Section End-->
+
+    <!-- Items Section Start -->
+    <section class="products" id="products">
+      <h2>
+        <span class="item">Item</span>
+        <span class="unggulan">Unggulan</span>
+        <span class="kami">Kami</span>
+      </h2>
+      <p>
+        Lengkapi gaya olahraga kamu dengan sepatu, outfit, dan aksesoris sporty,
+        modern, simpel, dan penuh energi.
+      </p>
+      <div class="row">
+        <div class="product-card">
+          <div class="product-icons">
+            <a href="#"><i data-feather="shopping-cart"></i></a>
+            <a href="#" class="item-detail-button"><i data-feather="eye"></i></a>
+          </div>
+          <div class="product-image">
+            <img src="img/products/1.png" alt="Item 1">
+            </div>
+            <div class="product-content">
+              <h3>HypeRun 1</h3>
+              <div class="product-starts">
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+              </div>
+              <div class="product-price">Rp 1.500.000 <p><span>Rp 1.999.999</p></span></div>
+            </div>
+          </div>
+        <div class="product-card">
+          <div class="product-icons">
+            <a href="#"><i data-feather="shopping-cart"></i></a>
+            <a href="#" class="item-detail-button"><i data-feather="eye"></i></a>
+          </div>
+          <div class="product-image">
+            <img src="img/products/2.png" alt="Item 1">
+            </div>
+            <div class="product-content">
+              <h3>SwiftTime</h3>
+              <div class="product-starts">
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star"></i>
+              </div>
+              <div class="product-price">Rp 5.500.000 <p><span>Rp 5.999.999</p></span></div>
+            </div>
+          </div>
+        <div class="product-card">
+          <div class="product-icons">
+            <a href="#"><i data-feather="shopping-cart"></i></a>
+            <a href="#" class="item-detail-button"><i data-feather="eye"></i></a>
+          </div>
+          <div class="product-image">
+            <img src="img/products/3.png" alt="Item 1">
+            </div>
+            <div class="product-content">
+              <h3>HypeRun 2</h3>
+              <div class="product-starts">
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+              </div>
+              <div class="product-price">Rp 1.000.000 <p><span>Rp 1.300.000</p></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Items Section End -->
+
+    <!-- Contact Section Start -->
+    <section id="contact" class="contact">
+      <h2><span>Kontak Kami</span></h2>
+      <p>Hubungi kami kapan saja, selalu siap bantu dengan senyuman.</p>
+      <div class="row">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3959.5467031969856!2d110.36019719788398!3d-7.062425092205987!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e70897d2156b5a7%3A0x8a910b98b1ce055c!2sFakultas%20Teknik%20Universitas%20Wahid%20Hasyim!5e0!3m2!1sid!2sid!4v1758353699819!5m2!1sid!2sid"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          class="map"
+        ></iframe>
+        <form action="">
+          <div class="input-group">
+            <i data-feather="user"></i> <input type="text" placeholder="nama" />
+          </div>
+          <div class="input-group">
+            <i data-feather="mail"></i>
+            <input type="text" placeholder="email" />
+          </div>
+          <div class="input-group">
+            <i data-feather="phone"></i>
+            <input type="text" placeholder="no handphone" />
+          </div>
+          <button type="submit" class="btn">Kirim Pesan</button>
+        </form>
+      </div>
+    </section>
+    <!-- Contact Section End -->
+
+    <!-- Footer Start -->
+    <footer>
+      <div class="socials">
+        <a
+          href="https://www.instagram.com/nbllsptn"
+          target="_blank"
+          rel="noopener"
+        >
+          <i data-feather="instagram"></i>
+        </a>
+        <a href="https://x.com/bbbillll3" target="_blank" rel="noopener">
+          <i data-feather="x"></i>
+        </a>
+        <a
+          href="https://www.linkedin.com/in/Nabila Septina"
+          target="_blank"
+          rel="noopener"
+        >
+          <i data-feather="linkedin"></i>
+        </a>
+      </div>
+      <div class="links">
+        <a href="#home">Beranda</a> <a href="#about">Tentang Kami</a>
+        <a href="#menu">Produk</a> <a href="#contact">Kontak</a>
+      </div>
+      <div class="credit">
+        <p>Created by <a>Nabila Septina Rahmajanti</a>. | &copy; 2025.</p>
+      </div>
+    </footer>
+    <!-- Footer End -->
+
+    <!-- Modal Box Item Detail Start -->
+      <div class="modal" id="item-detail-modal">
+        <div class="modal-container">
+          <a href="#" class="close-icon"><i data-feather="x"></i></a>
+          <div class="modal-content">
+            <img src="img/products/1.png" alt="Product 1">
+            <div class="product-content">
+              <h3>HypeRun 1</h3>
+              <p>Desain fresh putih-orange yang aesthetic banget, perfect buat flex di jogging track atau sekadar OOTD. Solnya empuk kayak marshmallow, dijamin kaki bakal happy terus. Must-have item!</p>
+              <div class="product-starts">
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+                <i data-feather="star" class="star-full"></i>
+              </div>
+              <div class="product-price">Rp 1.500.000 <span>Rp 1.999.999</span></div>
+              <a href="#"><i data-feather="shopping-cart"></i><span>Keranjang</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    <!-- Modal Box Item Detail End-->
+
+    <!-- Feather Icons -->
+    <script>
+      feather.replace();
+    </script>
+
+    <!-- My Javascript -->
+    <script src="js/script.js"></script>
+  </body>
+</html>
